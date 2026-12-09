@@ -1,7 +1,7 @@
 ---
 layout: cv
 permalink: /cv/
-title: Résumé 
+title: Résumé
 nav: true
 nav_order: 3
 cv_pdf: Ryan Sutherland - Resume - 2024.pdf
