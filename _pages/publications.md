@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Here is a list of publications I have been apart of and written
+description: Here is a list of publications I have worked on.
 nav: true
 nav_order: 2
 ---
